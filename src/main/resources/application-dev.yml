@@ -1,0 +1,5 @@
+ollama:
+  base-url: http://localhost:11434
+
+qdrant:
+  base-url: http://localhost:6333
